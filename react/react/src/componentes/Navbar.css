@@ -1,0 +1,11 @@
+.navbar{
+    background-color: aqua;
+    text-align: center;
+display: flex;
+gap: 15px;
+justify-content: space-evenly;
+    
+}
+.link{
+    margin: 10px 50px;
+}
